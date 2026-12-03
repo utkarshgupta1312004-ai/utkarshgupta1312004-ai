@@ -34,18 +34,43 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
+          auth=$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          profile=$(gh api "users/$GITHUB_REPOSITORY_OWNER")
+          read -r repos followers following < <(jq -r '[.public_repos,.followers,.following] | @tsv' <<< "$profile")
+          for theme in light dark; do
+            if [[ "$theme" == dark ]]; then
+              background='#10243b'; ink='#f0f9ff'; accent='#67e8f9'
+            else
+              background='#eef7fc'; ink='#10243b'; accent='#09677c'
+            fi
+            cat > "dist/stats-$theme.svg" <<SVG
+          <svg xmlns="http://www.w3.org/2000/svg" width="495" height="126" viewBox="0 0 495 126" role="img" aria-label="GitHub public account statistics">
+            <rect width="495" height="126" rx="12" fill="$background"/>
+            <g font-family="system-ui,sans-serif" fill="$ink">
+              <text x="23" y="30" font-size="16" font-weight="700">GitHub account statistics</text>
+              <g fill="$accent" font-size="24" font-weight="700">
+                <text x="23" y="73">$repos</text><text x="194" y="73">$followers</text><text x="358" y="73">$following</text>
+              </g>
+              <g font-size="14">
+                <text x="23" y="100">Public repositories</text><text x="194" y="100">Followers</text><text x="358" y="100">Following</text>
+              </g>
+            </g>
+          </svg>
+          SVG
+          done
           git init --initial-branch=output publish
           cd publish
-          git -c http.extraheader="Authorization: Bearer $GH_TOKEN" remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
-          if git -c http.extraheader="Authorization: Bearer $GH_TOKEN" ls-remote --exit-code --heads origin refs/heads/output >/dev/null; then
-            git -c http.extraheader="Authorization: Bearer $GH_TOKEN" fetch --depth=1 origin output
+          git remote add origin "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git"
+          if git -c http.extraheader="Authorization: Basic $auth" ls-remote --exit-code --heads origin refs/heads/output >/dev/null; then
+            git -c http.extraheader="Authorization: Basic $auth" fetch --depth=1 origin output
             git reset --hard FETCH_HEAD
           fi
-          install -m 644 ../dist/snake.svg ../dist/snake-dark.svg .
+          install -m 644 ../dist/snake.svg ../dist/snake-dark.svg ../dist/stats-light.svg ../dist/stats-dark.svg .
           test -s snake.svg && test -s snake-dark.svg
-          git add snake.svg snake-dark.svg
+          git add snake.svg snake-dark.svg stats-light.svg stats-dark.svg
           if git diff --cached --quiet; then
             exit 0
           fi
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh contribution animations'
-          git -c http.extraheader="Authorization: Bearer $GH_TOKEN" push origin HEAD:refs/heads/output
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh GitHub statistics and contribution animations'
+          git -c http.extraheader="Authorization: Basic $auth" push origin HEAD:refs/heads/output

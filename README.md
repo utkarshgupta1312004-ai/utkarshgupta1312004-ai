@@ -45,8 +45,8 @@ My learning focus is how to build and evaluate tool-using AI workflows. I’m ex
 ## GitHub activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=utkarshgupta1312004-ai&hide_rank=true&show_icons=true&theme=github_dark">
-  <img src="https://github-readme-stats.vercel.app/api?username=utkarshgupta1312004-ai&hide_rank=true&show_icons=true&theme=default" width="450" alt="GitHub account statistics">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/utkarshgupta1312004-ai/utkarshgupta1312004-ai/output/stats-dark.svg">
+  <img src="https://raw.githubusercontent.com/utkarshgupta1312004-ai/utkarshgupta1312004-ai/output/stats-light.svg" width="450" alt="GitHub account statistics">
 </picture>
 
 <picture>
