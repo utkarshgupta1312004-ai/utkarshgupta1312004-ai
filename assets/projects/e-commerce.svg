@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="106" viewBox="0 0 600 106" role="img" aria-label="Cartivo">
+  <rect x="1" y="1" width="598" height="104" rx="12" fill="#0d1e32" stroke="#34536f" stroke-width="2"/>
+  <path d="M20 23v60" stroke="#67e8f9" stroke-width="3" stroke-linecap="round"/>
+  <g font-family="system-ui,sans-serif">
+    <text x="37" y="58" font-size="29" font-weight="700" fill="#f0f9ff">Cartivo</text>
+    <text x="39" y="82" font-size="16" fill="#a5d8e9">E-commerce / Django · PostgreSQL</text>
+  </g>
+  <path d="M551 38h16v16m0-16-18 18" fill="none" stroke="#67e8f9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

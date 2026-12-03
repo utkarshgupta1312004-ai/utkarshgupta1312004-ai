@@ -3,30 +3,34 @@
   <img src="https://raw.githubusercontent.com/utkarshgupta1312004-ai/utkarshgupta1312004-ai/main/assets/intro.svg" width="630" alt="Hi, I’m Utkarsh. I build Django web apps.">
 </div>
 
-[Portfolio](https://utkarsh-6t1r.onrender.com/) · [LinkedIn](https://www.linkedin.com/in/utkarshgupta89/)
+<p align="center">
+  <a href="https://utkarsh-6t1r.onrender.com/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/utkarshgupta89/">LinkedIn</a> ·
+  <a href="#selected-projects">Selected projects</a>
+</p>
 
-## About me
+## Profile
 
-I build database-backed web applications with Python, Django, SQL, and JavaScript. My public projects cover file tracking across departments, e-commerce, and online hiring.
+I develop web applications with **Python, Django, SQL, and JavaScript**. My projects include applications with separate interfaces for users and administrators, from routing files across departments to handling online job applications.
 
-### Internship experience
+### Experience
 
 **Python / Django Developer Intern · Softpro India**  
-My internship focus is web application development with Python and Django.
+Web application development with Python and Django.
 
-## Featured projects
+## Selected projects
 
-<a href="https://github.com/utkarshgupta1312004-ai/FTS"><img src="https://raw.githubusercontent.com/utkarshgupta1312004-ai/utkarshgupta1312004-ai/main/assets/fts.svg" width="264" alt="File Tracking System repository"></a>
+<a href="https://github.com/utkarshgupta1312004-ai/FTS"><img src="https://raw.githubusercontent.com/utkarshgupta1312004-ai/utkarshgupta1312004-ai/main/assets/projects/fts.svg" width="600" alt="File Tracking System"></a>
 
-Django application for routing files between departments and tracking their status from an administrative dashboard. [View source](https://github.com/utkarshgupta1312004-ai/FTS).
+Tracks files as they move between departments. Staff can view assigned files and check their status, while administrators can manage departments and review file movement. [View File Tracking System on GitHub](https://github.com/utkarshgupta1312004-ai/FTS).
 
-<a href="https://github.com/utkarshgupta1312004-ai/E-Commerce"><img src="https://raw.githubusercontent.com/utkarshgupta1312004-ai/utkarshgupta1312004-ai/main/assets/e-commerce.svg" width="264" alt="Cartivo repository"></a>
+<a href="https://github.com/utkarshgupta1312004-ai/E-Commerce"><img src="https://raw.githubusercontent.com/utkarshgupta1312004-ai/utkarshgupta1312004-ai/main/assets/projects/e-commerce.svg" width="600" alt="Cartivo"></a>
 
-Modular Django e-commerce platform with a customer storefront and a management dashboard. [View source](https://github.com/utkarshgupta1312004-ai/E-Commerce).
+Pairs a customer storefront with a management dashboard in a modular Django application. The repository documents local setup and PostgreSQL deployment on Render. [View Cartivo on GitHub](https://github.com/utkarshgupta1312004-ai/E-Commerce).
 
-<a href="https://github.com/utkarshgupta1312004-ai/JOBPORTAL"><img src="https://raw.githubusercontent.com/utkarshgupta1312004-ai/utkarshgupta1312004-ai/main/assets/jobportal.svg" width="264" alt="Job Portal repository"></a>
+<a href="https://github.com/utkarshgupta1312004-ai/JOBPORTAL"><img src="https://raw.githubusercontent.com/utkarshgupta1312004-ai/utkarshgupta1312004-ai/main/assets/projects/jobportal.svg" width="600" alt="Job Portal"></a>
 
-Django hiring portal for browsing listings, submitting applications, and managing applicants. [View source](https://github.com/utkarshgupta1312004-ai/JOBPORTAL).
+Candidates browse job listings and submit applications. Administrators manage postings and review applicants through a dedicated dashboard. [View Job Portal on GitHub](https://github.com/utkarshgupta1312004-ai/JOBPORTAL).
 
 ## Technologies
 
@@ -40,7 +44,7 @@ Django hiring portal for browsing listings, submitting applications, and managin
 
 ## Agentic AI learning
 
-My learning focus is how to build and evaluate tool-using AI workflows. I’m exploring structured outputs, tool calling, multi-step task design, and the points where a workflow should ask for human review.
+I’m learning how to connect models to tools, validate structured outputs, and evaluate multi-step workflows. I’m also exploring when an agent should pause for human review before taking an action.
 
 ## GitHub activity
 
