@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="126" viewBox="0 0 495 126" role="img" aria-label="GitHub public account statistics">
+  <rect width="495" height="126" rx="12" fill="#10243b"/>
+  <g font-family="system-ui,sans-serif" fill="#f0f9ff">
+    <text x="23" y="30" font-size="16" font-weight="700">GitHub account statistics</text>
+    <g fill="#67e8f9" font-size="24" font-weight="700">
+      <text x="23" y="73">4</text><text x="194" y="73">1</text><text x="358" y="73">4</text>
+    </g>
+    <g font-size="14">
+      <text x="23" y="100">Public repositories</text><text x="194" y="100">Followers</text><text x="358" y="100">Following</text>
+    </g>
+  </g>
+</svg>
